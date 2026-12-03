@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "description": "Integrated-test profile. Distances are random-spread chunk cells; only newly generated terrain uses these values.",
+  "structures": {
+    "aventura:regis/regice_cave": {"spacing": 256, "separation": 80},
+    "aventura:regis/regirock_cave": {"spacing": 256, "separation": 80},
+    "aventura:regis/registeel_cave": {"spacing": 256, "separation": 80},
+    "aventura:regis/regieleki_cave": {"spacing": 256, "separation": 80},
+    "aventura:regis/regidrago_cave": {"spacing": 256, "separation": 80},
+    "aventura:regis/snowpoint_temple": {"spacing": 384, "separation": 128},
+    "aventura:sky_pillar": {"spacing": 240, "separation": 80},
+    "aventura:ice_cave": {"spacing": 200, "separation": 70},
+    "aventura:mesa_peak": {"spacing": 200, "separation": 70},
+    "aventura:power_plant": {"spacing": 200, "separation": 70},
+    "aventura:team_rocket_hq": {"spacing": 240, "separation": 80},
+    "legends_untold:mew_ruins": {"spacing": 250, "separation": 80},
+    "legends_untold:psychic_den": {"spacing": 250, "separation": 80},
+    "legends_untold:water_den": {"spacing": 250, "separation": 80},
+    "legends_untold:xerneas_tree": {"spacing": 300, "separation": 100},
+    "aventura:rgs/pewter_gym": {"spacing": 64, "separation": 16},
+    "aventura:rgs/cerulean_gym": {"spacing": 64, "separation": 16},
+    "aventura:rgs/vermilion_gym": {"spacing": 64, "separation": 16},
+    "aventura:rgs/celadon_gym": {"spacing": 64, "separation": 16},
+    "aventura:rgs/fuchsia_gym": {"spacing": 64, "separation": 16},
+    "aventura:rgs/cinnabar_gym": {"spacing": 64, "separation": 16},
+    "aventura:rgs/saffron_gym": {"spacing": 64, "separation": 16},
+    "aventura:rgs/blackthorn_gym": {"spacing": 128, "separation": 24},
+    "aventura:rgs/kanto_league": {"spacing": 192, "separation": 48}
+  },
+  "raid_dens": {"minecraft:overworld": 16384}
+}

@@ -1,0 +1,14 @@
+{
+  "result": "mewtwo level=1",
+  "fossils": [
+    {
+      "item": "minecraft:paper",
+      "nbt": {
+        "aventura": {
+          "legends_untold_item": "mew_dna"
+        }
+      }
+    },
+    "cobblemon:revive"
+  ]
+}

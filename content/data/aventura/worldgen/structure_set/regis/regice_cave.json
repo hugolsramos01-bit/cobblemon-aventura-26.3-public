@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "aventura:regis/regice_cave",
+      "weight": 10
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 967314372,
+    "spacing": 256,
+    "separation": 80
+  }
+}

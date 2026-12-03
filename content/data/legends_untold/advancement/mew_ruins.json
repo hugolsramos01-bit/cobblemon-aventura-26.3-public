@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "id": "cobblemon:pokemon_model",
+      "components": {
+        "cobblemon:pokemon_item": {
+          "species": "cobblemon:mew",
+          "aspects": [
+            "male"
+          ]
+        }
+      }
+    },
+    "title": {
+      "text": "Far, Far Away"
+    },
+    "description": {
+      "text": "Find the Faraway Ruins"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "legends_untold:find_legendary",
+  "criteria": {
+    "mew_ruins": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": "legends_untold:mew_ruins"
+            }
+          },
+          "type": "minecraft:entity_properties"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "mew_ruins"
+    ]
+  ],
+  "rewards": {
+    "function": "aventura:legends_untold/trigger_mew"
+  },
+  "sends_telemetry_event": false
+}

@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "aventura-pilot-gametest",
+  "version": "0.2.0",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-gametest": [
+      "local.aventura.AltarGameTest",
+      "local.aventura.RgsGameTest"
+    ]
+  },
+  "depends": {
+    "aventura_pilot": "*"
+  }
+}

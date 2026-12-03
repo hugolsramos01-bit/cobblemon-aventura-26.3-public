@@ -1,0 +1,9 @@
+.gradle/
+build/
+run/
+.idea/
+.vscode/
+*.log
+__pycache__/
+hs_err_pid*
+replay_pid*

@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "aventura:regis/snowpoint_temple",
+      "weight": 10
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 950820913,
+    "spacing": 384,
+    "separation": 128
+  }
+}

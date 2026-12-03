@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "aventura:rgs/pewter_gym",
+    "aventura:rgs/cerulean_gym",
+    "aventura:rgs/vermilion_gym",
+    "aventura:rgs/celadon_gym",
+    "aventura:rgs/fuchsia_gym",
+    "aventura:rgs/cinnabar_gym",
+    "aventura:rgs/saffron_gym",
+    "aventura:rgs/blackthorn_gym",
+    "aventura:rgs/kanto_league"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "aventura_pilot",
+  "version": "0.7.0-dev",
+  "name": "Aventura — Santuários Lendários",
+  "environment": "*",
+  "mixins": ["aventura.mixins.json"],
+  "depends": {
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "cobblemon": ">=1.8.2",
+    "rctmod": "*"
+  },
+  "entrypoints": {
+    "main": [
+      "local.aventura.AventuraMod"
+    ]
+  }
+}

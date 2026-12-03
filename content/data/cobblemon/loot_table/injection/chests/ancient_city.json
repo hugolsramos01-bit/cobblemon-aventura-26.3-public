@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "cobblemon:link_cable",
+          "modifier": [
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ]
+        }
+      ],
+      "condition": [
+        {
+          "chance": 0.125,
+          "type": "minecraft:random_chance"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "bonus_rolls": 0.5,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "legends_untold:sets/legendary_items"
+        }
+      ],
+      "condition": [
+        {
+          "chance": 0.1,
+          "type": "minecraft:random_chance"
+        }
+      ]
+    }
+  ]
+}

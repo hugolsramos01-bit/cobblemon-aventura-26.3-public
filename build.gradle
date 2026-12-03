@@ -1,0 +1,126 @@
+plugins {
+    id 'dev.architectury.loom-no-remap' version '1.17.493'
+}
+if (providers.gradleProperty('rgsBuildRoot').isPresent()) {
+    layout.buildDirectory = file(providers.gradleProperty('rgsBuildRoot').get())
+}
+group = 'local.aventura'
+version = '0.7.0-dev'
+repositories {
+    mavenLocal()
+    mavenCentral()
+    maven { url = 'https://maven.fabricmc.net/' }
+    maven { url = 'https://maven.architectury.dev/' }
+}
+dependencies {
+    minecraft 'net.minecraft:minecraft:26.3'
+    implementation 'net.fabricmc:fabric-loader:0.19.5'
+    implementation 'net.fabricmc.fabric-api:fabric-api:0.162.0+26.3'
+    implementation 'dev.architectury:architectury-fabric:22.0.5'
+    implementation 'net.fabricmc:fabric-language-kotlin:1.14.1+kotlin.2.4.20'
+    implementation 'com.cobblemon:fabric:1.8.2+26.3:dev-runtime'
+    // External mods for an isolated RGS integration run; never included in our JAR.
+    if (providers.gradleProperty('rgsRuntimeMods').isPresent()) {
+        runtimeOnly files(providers.gradleProperty('rgsRuntimeMods').get().split(';'))
+    }
+}
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(25)
+}
+fabricApi {
+    configureTests {
+        createSourceSet = true
+        modId = 'aventura-pilot-gametest'
+        enableGameTests = true
+        eula = true
+        if (providers.gradleProperty('rgsKeepWorld').isPresent()) clearRunDirectory = false
+        if (providers.gradleProperty('rgsClientTests').isPresent()) enableClientGameTests = true
+        if (providers.gradleProperty('rgsClientTests').isPresent()) username = 'RgsVerifier'
+    }
+}
+if (providers.gradleProperty('rgsClientTests').isPresent()) {
+    loom.runs.named('clientGameTest') {
+        if (providers.gradleProperty('rgsClientRunDir').isPresent())
+            runDir providers.gradleProperty('rgsClientRunDir').get()
+        vmArg '-Daventura.rgs.client.stage=' + providers.gradleProperty('rgsClientStage').getOrElse('write')
+        vmArg '-Daventura.rgs.client.profile=' + providers.gradleProperty('rgsFurniture').getOrElse('vanilla')
+        vmArg '-Daventura.rgs.client.proof=' + layout.buildDirectory.file('rgs-client-proof.json').get().asFile.absolutePath
+    }
+}
+loom.runs.named('gameTest') {
+    if (providers.gradleProperty('rgsRunDir').isPresent())
+        runDir providers.gradleProperty('rgsRunDir').get()
+    if (providers.gradleProperty('rgsTestFilter').isPresent())
+        vmArg '-Dfabric-api.gametest.filter=' + providers.gradleProperty('rgsTestFilter').get()
+    if (providers.gradleProperty('rgsLeaguePerf').isPresent())
+        vmArg '-Daventura.perf.league=true'
+    if (providers.gradleProperty('rgsLivePerf').isPresent())
+        vmArg '-Daventura.perf.rgs_live=true'
+}
+tasks.register('importRgs', Exec) {
+    commandLine 'python', 'tools/import_rgs.py'
+}
+tasks.register('buildDatapack', Exec) {
+    // The converted structures are tracked in content/. Normal builds must
+    // use those pinned inputs, not download upstream or rewrite the checkout.
+    commandLine 'python', 'tools/build_pack.py', '--output-root', layout.buildDirectory.get().asFile.absolutePath,
+            '--furniture-profile', providers.gradleProperty('rgsFurniture').getOrElse('vanilla')
+}
+tasks.register('buildMacawVariant', Exec) {
+    dependsOn tasks.named('jar')
+    commandLine 'python', 'tools/build_macaw_variant.py', '--build-root', layout.buildDirectory.get().asFile.absolutePath
+}
+sourceSets.main.resources.srcDir(layout.buildDirectory.dir('datapack'))
+tasks.named('processResources') {
+    dependsOn 'buildDatapack'
+    doLast {
+        // A stale resource snapshot can survive when generated files are
+        // removed from build/datapack. Keep the retired duplicate Sky Pillar
+        // out of the runtime JAR even after incremental builds.
+        delete files(
+                layout.buildDirectory.file('resources/main/data/legends_untold/structure/sky_pillar.nbt'),
+                layout.buildDirectory.file('resources/main/data/legends_untold/worldgen/processor_list/sky_pillar.json'),
+                layout.buildDirectory.file('resources/main/data/legends_untold/worldgen/structure/sky_pillar.json'),
+                layout.buildDirectory.file('resources/main/data/legends_untold/worldgen/structure_set/sky_pillar.json'),
+                layout.buildDirectory.file('resources/main/data/legends_untold/worldgen/template_pool/sky_pillar.json'),
+                layout.buildDirectory.file('resources/main/data/legends_untold/tags/worldgen/structure/sky_pillar.json')
+        )
+    }
+}
+tasks.withType(JavaCompile).configureEach { options.release = 25 }
+
+base { archivesName = 'aventura-pilot' }
+def proofDirectory = layout.buildDirectory.dir('restart-proof-' + UUID.randomUUID()).get().asFile
+def previousProbe = null
+['write', 'reopen', 'closed'].each { stage ->
+    def predecessor = previousProbe
+    def probe = tasks.register('probe' + stage.capitalize(), JavaExec) {
+        dependsOn tasks.named('gametestClasses')
+        if (predecessor != null) dependsOn predecessor
+        classpath = files(sourceSets.main.output, sourceSets.gametest.output,
+                configurations.runtimeClasspath.filter { it.name.startsWith('gson-') })
+        mainClass = 'local.aventura.PersistenceProbe'
+        javaLauncher = javaToolchains.launcherFor { languageVersion = JavaLanguageVersion.of(25) }
+        args stage, proofDirectory.absolutePath
+        maxHeapSize = '256m'
+    }
+    previousProbe = probe
+}
+tasks.register('verifyPersistence') { dependsOn previousProbe }
+def rgsProofDirectory = layout.buildDirectory.dir('rgs-restart-proof-' + UUID.randomUUID()).get().asFile
+def previousRgsProbe = null
+['write', 'reopen', 'closed'].each { stage ->
+    def predecessor = previousRgsProbe
+    def probe = tasks.register('probeRgs' + stage.capitalize(), JavaExec) {
+        dependsOn tasks.named('gametestClasses')
+        if (predecessor != null) dependsOn predecessor
+        classpath = files(sourceSets.main.output, sourceSets.gametest.output,
+                configurations.runtimeClasspath.filter { it.name.startsWith('gson-') })
+        mainClass = 'local.aventura.RgsPersistenceProbe'
+        javaLauncher = javaToolchains.launcherFor { languageVersion = JavaLanguageVersion.of(25) }
+        args stage, rgsProofDirectory.absolutePath
+        maxHeapSize = '256m'
+    }
+    previousRgsProbe = probe
+}
+tasks.register('verifyRgsPersistence') { dependsOn previousRgsProbe }

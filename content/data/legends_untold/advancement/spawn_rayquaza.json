@@ -1,0 +1,83 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:echo_shard",
+      "components": {
+        "minecraft:item_model": "legends_untold:jade_orb"
+      }
+    },
+    "title": {
+      "text": "Sky High"
+    },
+    "description": {
+      "text": "Bring a Jade Orb to the top of Sky Pillar and meet Rayquaza"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "legends_untold:sky_pillar",
+  "criteria": {
+    "sky_pillar": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "raining": false,
+              "thundering": false,
+              "type": "minecraft:weather_check"
+            },
+            {
+              "entity": "this",
+              "predicate": {
+                "minecraft:location": {
+                  "structures": "aventura:sky_pillar",
+                  "light": {
+                    "light": 15
+                  }
+                },
+                "minecraft:stepping_on": {
+                  "block": {
+                    "blocks": [
+                      "minecraft:andesite",
+                      "minecraft:cobblestone",
+                      "minecraft:gravel",
+                      "minecraft:andesite_stairs",
+                      "minecraft:suspicious_gravel",
+                      "minecraft:granite",
+                      "minecraft:polished_granite"
+                    ]
+                  }
+                },
+                "minecraft:equipment": {
+                  "mainhand": {
+                    "items": [
+                      "minecraft:echo_shard"
+                    ],
+                    "components": {
+                      "minecraft:custom_data": {
+                        "aventura": {
+                          "legends_untold_item": "jade_orb"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "type": "minecraft:entity_properties"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "sky_pillar"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

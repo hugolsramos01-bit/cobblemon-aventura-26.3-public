@@ -1,0 +1,24 @@
+{
+  "name": "aventura:regis/pokemon/regirock",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "aventura:regis/pokemon/regirock",
+        "processors": "minecraft:empty"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "aventura:regis/pokemon/regirock_shiny",
+        "processors": "minecraft:empty"
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "target": "cobblemon:mew",
+  "drops": {
+    "amount": "1",
+    "entries": [
+      {
+        "item": "minecraft:paper",
+        "components": {
+          "minecraft:custom_data": {
+            "aventura": {
+              "legends_untold_item": "mew_dna"
+            }
+          },
+          "minecraft:item_name": {
+            "text": "Mew DNA",
+            "color": "aqua"
+          },
+          "minecraft:item_model": "legends_untold:mew_dna",
+          "minecraft:max_stack_size": 1
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+give @p minecraft:nether_star[minecraft:custom_data={aventura:{legends_untold_item:"comet_shard"}},minecraft:item_name={text:"Comet Shard",color:"aqua"},minecraft:item_model="legends_untold:comet_shard",minecraft:max_stack_size=1] 1

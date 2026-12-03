@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:paper",
+      "components": {
+        "minecraft:item_model": "legends_untold:mew_dna"
+      }
+    },
+    "title": {
+      "text": "Mew Was Here"
+    },
+    "description": {
+      "translate": "Find Mew DNA in a Legendary Structure"
+    }
+  },
+  "parent": "legends_untold:find_legendary",
+  "criteria": {
+    "check_inv": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:paper"
+            ],
+            "components": {
+              "minecraft:custom_data": {
+                "aventura": {
+                  "legends_untold_item": "mew_dna"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

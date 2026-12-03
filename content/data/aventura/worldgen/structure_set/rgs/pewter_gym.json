@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "aventura:rgs/pewter_gym",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 64,
+    "separation": 16,
+    "salt": 837590
+  }
+}

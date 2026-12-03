@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "aventura:rgs/kanto_league",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "project_start_to_heightmap": "MOTION_BLOCKING_NO_LEAVES",
+    "spacing": 192,
+    "separation": 48,
+    "salt": 785435
+  }
+}

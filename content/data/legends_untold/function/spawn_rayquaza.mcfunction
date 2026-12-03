@@ -1,0 +1,1 @@
+function aventura:legends_untold/trigger_rayquaza

@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "aventura:rgs/blackthorn_gym",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "project_start_to_heightmap": "MOTION_BLOCKING_NO_LEAVES",
+    "spacing": 128,
+    "separation": 24,
+    "salt": 444979
+  }
+}

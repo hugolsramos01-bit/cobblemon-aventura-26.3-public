@@ -1,0 +1,24 @@
+{
+  "name": "aventura:regis/pokemon/registeel",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "aventura:regis/pokemon/registeel",
+        "processors": "minecraft:empty"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "aventura:regis/pokemon/registeel_shiny",
+        "processors": "minecraft:empty"
+      }
+    }
+  ]
+}

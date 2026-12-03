@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "id": "cobblemon:master_ball"
+    },
+    "title": {
+      "text": "Legendary Encounter"
+    },
+    "description": {
+      "text": "Find any Legendary Structure"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "cobblemon:catching/first_catch",
+  "criteria": {
+    "sky_pillar": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": "aventura:sky_pillar"
+            }
+          },
+          "type": "minecraft:entity_properties"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "sky_pillar"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

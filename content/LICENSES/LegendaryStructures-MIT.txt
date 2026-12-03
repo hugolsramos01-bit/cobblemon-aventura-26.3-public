@@ -1,0 +1,47 @@
+LegendaryStructures [Cobblemon] — third-party construction attribution
+
+Original project credited by the publisher: LastGreenSeer.
+Updated unofficial port: https://modrinth.com/datapack/legendarystructures
+Publisher on CurseForge: bonanca
+https://www.curseforge.com/minecraft/data-packs/legendarystructures
+Version: 1.1.0 (hotfix), Modrinth version V87eg5k6.
+Retrieved: 2026-10-18.
+
+The Modrinth project metadata declares MIT. The CurseForge page for the byte-
+identical v1.1.0 archive declares "All Rights Reserved". Both ZIPs contain no
+LICENSE/COPYING file or copyright notice. No copyright year or named copyright
+holder has been invented here. The declarations conflict, so redistribution
+rights are unresolved; this file records the Modrinth declaration and its
+standard MIT terms, not an independent grant of rights. Do not treat the MIT
+text alone as proof that all source assets may be redistributed.
+
+Included derivatives: data/aventura/structure/{sky_pillar,ice_cave,mesa_peak,
+power_plant_lower,power_plant_upper,team_rocket_hq}.nbt.
+Changes by Aventura: removed legacy command blocks, marker entities, redstone
+trigger components and optional spawn-piece connectors. Added one persistent
+encounter altar to each of the Ice Cave, Mesa Peak, Power Plant lower section,
+Team Rocket HQ and the existing Sky Pillar. The Power Plant roof/lower-floor
+connector is preserved. Decorative villagers and bats in Team Rocket HQ remain.
+No Pixelmon assets included. See docs/research/legendarystructures-import.json
+for exact input/output hashes and transformation counts; Sky Pillar details are
+in docs/research/sky-pillar-import.json.
+
+MIT License — permission terms
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+of the Software, and to permit persons to whom the Software is furnished to do
+so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

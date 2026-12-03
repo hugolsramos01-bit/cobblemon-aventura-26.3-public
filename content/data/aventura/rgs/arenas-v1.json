@@ -1,0 +1,612 @@
+{
+  "schema": 1,
+  "sourceSha256": "44bde94c720a30390aa1f7474f3909c4195ae50818c7143fdb8c8ab70e62429c",
+  "arenas": [
+    {
+      "key": "pewter",
+      "template": "pewter_gym",
+      "origin": [
+        12,
+        1,
+        13
+      ],
+      "initial": {
+        "trigger": [
+          12,
+          3,
+          3
+        ],
+        "block": "minecraft:bamboo_pressure_plate",
+        "trainer": "leader_brock_019e",
+        "spawn": [
+          12,
+          3,
+          13
+        ],
+        "gem": null,
+        "hideParticles": true
+      },
+      "rematch": {
+        "trigger": [
+          21,
+          3,
+          13
+        ],
+        "block": "minecraft:stone_button",
+        "trainer": "leader_brock_019e",
+        "spawn": [
+          20,
+          3,
+          13
+        ],
+        "gem": "cobblemon:rock_gem",
+        "hideParticles": true
+      },
+      "elevator": null
+    },
+    {
+      "key": "cerulean",
+      "template": "cerulean_gym",
+      "origin": [
+        12,
+        1,
+        13
+      ],
+      "initial": {
+        "trigger": [
+          12,
+          3,
+          3
+        ],
+        "block": "minecraft:bamboo_pressure_plate",
+        "trainer": "leader_misty_019f",
+        "spawn": [
+          12,
+          3,
+          13
+        ],
+        "gem": null,
+        "hideParticles": true
+      },
+      "rematch": {
+        "trigger": [
+          21,
+          3,
+          13
+        ],
+        "block": "minecraft:stone_button",
+        "trainer": "leader_misty_019f",
+        "spawn": [
+          20,
+          3,
+          13
+        ],
+        "gem": "cobblemon:water_gem",
+        "hideParticles": true
+      },
+      "elevator": null
+    },
+    {
+      "key": "vermilion",
+      "template": "vermilion_gym",
+      "origin": [
+        12,
+        1,
+        13
+      ],
+      "initial": {
+        "trigger": [
+          12,
+          3,
+          3
+        ],
+        "block": "minecraft:bamboo_pressure_plate",
+        "trainer": "leader_lt_surge_01a0",
+        "spawn": [
+          12,
+          3,
+          13
+        ],
+        "gem": null,
+        "hideParticles": true
+      },
+      "rematch": {
+        "trigger": [
+          21,
+          3,
+          13
+        ],
+        "block": "minecraft:stone_button",
+        "trainer": "leader_lt_surge_01a0",
+        "spawn": [
+          20,
+          3,
+          13
+        ],
+        "gem": "cobblemon:electric_gem",
+        "hideParticles": true
+      },
+      "elevator": null
+    },
+    {
+      "key": "celadon",
+      "template": "celadon_gym",
+      "origin": [
+        12,
+        1,
+        13
+      ],
+      "initial": {
+        "trigger": [
+          12,
+          3,
+          3
+        ],
+        "block": "minecraft:bamboo_pressure_plate",
+        "trainer": "leader_erika_01a1",
+        "spawn": [
+          12,
+          3,
+          13
+        ],
+        "gem": null,
+        "hideParticles": true
+      },
+      "rematch": {
+        "trigger": [
+          21,
+          3,
+          13
+        ],
+        "block": "minecraft:stone_button",
+        "trainer": "leader_erika_01a1",
+        "spawn": [
+          20,
+          3,
+          13
+        ],
+        "gem": "cobblemon:grass_gem",
+        "hideParticles": true
+      },
+      "elevator": null
+    },
+    {
+      "key": "fuchsia",
+      "template": "fuchsia_gym",
+      "origin": [
+        12,
+        1,
+        13
+      ],
+      "initial": {
+        "trigger": [
+          12,
+          3,
+          3
+        ],
+        "block": "minecraft:bamboo_pressure_plate",
+        "trainer": "leader_koga_01a2",
+        "spawn": [
+          12,
+          3,
+          13
+        ],
+        "gem": null,
+        "hideParticles": true
+      },
+      "rematch": {
+        "trigger": [
+          21,
+          3,
+          13
+        ],
+        "block": "minecraft:stone_button",
+        "trainer": "leader_koga_01a2",
+        "spawn": [
+          20,
+          3,
+          13
+        ],
+        "gem": "cobblemon:poison_gem",
+        "hideParticles": true
+      },
+      "elevator": null
+    },
+    {
+      "key": "cinnabar",
+      "template": "cinnabar_gym",
+      "origin": [
+        12,
+        1,
+        13
+      ],
+      "initial": {
+        "trigger": [
+          12,
+          3,
+          3
+        ],
+        "block": "minecraft:bamboo_pressure_plate",
+        "trainer": "leader_blaine_01a3",
+        "spawn": [
+          12,
+          3,
+          13
+        ],
+        "gem": null,
+        "hideParticles": true
+      },
+      "rematch": {
+        "trigger": [
+          21,
+          3,
+          13
+        ],
+        "block": "minecraft:stone_button",
+        "trainer": "leader_blaine_01a3",
+        "spawn": [
+          20,
+          3,
+          13
+        ],
+        "gem": "cobblemon:fire_gem",
+        "hideParticles": true
+      },
+      "elevator": null
+    },
+    {
+      "key": "saffron",
+      "template": "saffron_gym",
+      "origin": [
+        12,
+        1,
+        13
+      ],
+      "initial": {
+        "trigger": [
+          12,
+          3,
+          3
+        ],
+        "block": "minecraft:bamboo_pressure_plate",
+        "trainer": "leader_sabrina_01a4",
+        "spawn": [
+          12,
+          3,
+          13
+        ],
+        "gem": null,
+        "hideParticles": true
+      },
+      "rematch": {
+        "trigger": [
+          21,
+          3,
+          13
+        ],
+        "block": "minecraft:stone_button",
+        "trainer": "leader_sabrina_01a4",
+        "spawn": [
+          20,
+          3,
+          13
+        ],
+        "gem": "cobblemon:psychic_gem",
+        "hideParticles": true
+      },
+      "elevator": null
+    },
+    {
+      "key": "blackthorn",
+      "template": "blackthorn_gym",
+      "origin": [
+        12,
+        1,
+        13
+      ],
+      "initial": {
+        "trigger": [
+          12,
+          3,
+          3
+        ],
+        "block": "minecraft:bamboo_pressure_plate",
+        "trainer": "leader_clair_004a",
+        "spawn": [
+          12,
+          3,
+          13
+        ],
+        "gem": null,
+        "hideParticles": true
+      },
+      "rematch": {
+        "trigger": [
+          21,
+          3,
+          13
+        ],
+        "block": "minecraft:stone_button",
+        "trainer": "leader_clair_004a",
+        "spawn": [
+          20,
+          3,
+          13
+        ],
+        "gem": "cobblemon:dragon_gem",
+        "hideParticles": true
+      },
+      "elevator": null
+    },
+    {
+      "key": "league.lorelei",
+      "template": "kanto_league",
+      "origin": [
+        36,
+        26,
+        41
+      ],
+      "initial": {
+        "trigger": [
+          36,
+          29,
+          61
+        ],
+        "block": "minecraft:warped_pressure_plate",
+        "trainer": "elite_four_lorelei_004e",
+        "spawn": [
+          36,
+          30,
+          36
+        ],
+        "gem": null,
+        "hideParticles": true
+      },
+      "rematch": {
+        "trigger": [
+          36,
+          29,
+          34
+        ],
+        "block": "minecraft:warped_button",
+        "trainer": "elite_four_lorelei_004e",
+        "spawn": [
+          36,
+          30,
+          36
+        ],
+        "gem": "cobblemon:ice_gem",
+        "hideParticles": true
+      },
+      "elevator": {
+        "trigger": [
+          36,
+          11,
+          61
+        ],
+        "block": "minecraft:polished_blackstone_pressure_plate",
+        "destination": [
+          36.5,
+          29.5,
+          61.5
+        ]
+      }
+    },
+    {
+      "key": "league.bruno",
+      "template": "kanto_league",
+      "origin": [
+        36,
+        54,
+        41
+      ],
+      "initial": {
+        "trigger": [
+          36,
+          57,
+          61
+        ],
+        "block": "minecraft:acacia_pressure_plate",
+        "trainer": "elite_four_bruno_0051",
+        "spawn": [
+          36,
+          59,
+          36
+        ],
+        "gem": null,
+        "hideParticles": true
+      },
+      "rematch": {
+        "trigger": [
+          36,
+          59,
+          34
+        ],
+        "block": "minecraft:oak_button",
+        "trainer": "elite_four_bruno_0051",
+        "spawn": [
+          36,
+          59,
+          36
+        ],
+        "gem": "cobblemon:fighting_gem",
+        "hideParticles": true
+      },
+      "elevator": {
+        "trigger": [
+          36,
+          39,
+          61
+        ],
+        "block": "minecraft:polished_blackstone_pressure_plate",
+        "destination": [
+          36.5,
+          57.5,
+          61.5
+        ]
+      }
+    },
+    {
+      "key": "league.agatha",
+      "template": "kanto_league",
+      "origin": [
+        36,
+        82,
+        41
+      ],
+      "initial": {
+        "trigger": [
+          36,
+          85,
+          61
+        ],
+        "block": "minecraft:crimson_pressure_plate",
+        "trainer": "elite_four_agatha_0053",
+        "spawn": [
+          36,
+          86,
+          36
+        ],
+        "gem": null,
+        "hideParticles": false
+      },
+      "rematch": {
+        "trigger": [
+          36,
+          86,
+          35
+        ],
+        "block": "minecraft:crimson_button",
+        "trainer": "elite_four_agatha_0054",
+        "spawn": [
+          36,
+          86,
+          36
+        ],
+        "gem": "cobblemon:poison_gem",
+        "hideParticles": true
+      },
+      "elevator": {
+        "trigger": [
+          36,
+          67,
+          61
+        ],
+        "block": "minecraft:polished_blackstone_pressure_plate",
+        "destination": [
+          36.5,
+          85.5,
+          61.5
+        ]
+      }
+    },
+    {
+      "key": "league.lance",
+      "template": "kanto_league",
+      "origin": [
+        36,
+        110,
+        41
+      ],
+      "initial": {
+        "trigger": [
+          36,
+          113,
+          61
+        ],
+        "block": "minecraft:warped_pressure_plate",
+        "trainer": "elite_four_lance_0057",
+        "spawn": [
+          36,
+          114,
+          36
+        ],
+        "gem": null,
+        "hideParticles": false
+      },
+      "rematch": {
+        "trigger": [
+          36,
+          114,
+          35
+        ],
+        "block": "minecraft:warped_button",
+        "trainer": "elite_four_lance_0057",
+        "spawn": [
+          36,
+          114,
+          36
+        ],
+        "gem": "cobblemon:dragon_gem",
+        "hideParticles": true
+      },
+      "elevator": {
+        "trigger": [
+          36,
+          95,
+          61
+        ],
+        "block": "minecraft:polished_blackstone_pressure_plate",
+        "destination": [
+          36.5,
+          113.5,
+          61.5
+        ]
+      }
+    },
+    {
+      "key": "league.champion",
+      "template": "kanto_league",
+      "origin": [
+        36,
+        134,
+        41
+      ],
+      "initial": {
+        "trigger": [
+          36,
+          137,
+          61
+        ],
+        "block": "minecraft:polished_blackstone_pressure_plate",
+        "trainer": "champion_terry_01b8",
+        "spawn": [
+          36,
+          138,
+          36
+        ],
+        "gem": null,
+        "hideParticles": true
+      },
+      "rematch": {
+        "trigger": [
+          36,
+          138,
+          35
+        ],
+        "block": "minecraft:warped_button",
+        "trainer": "champion_terry_01b8",
+        "spawn": [
+          36,
+          138,
+          36
+        ],
+        "gem": "cobblemon:normal_gem",
+        "hideParticles": true
+      },
+      "elevator": {
+        "trigger": [
+          36,
+          123,
+          61
+        ],
+        "block": "minecraft:polished_blackstone_pressure_plate",
+        "destination": [
+          36.5,
+          137.5,
+          61.5
+        ]
+      }
+    }
+  ]
+}

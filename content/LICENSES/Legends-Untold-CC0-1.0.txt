@@ -1,0 +1,8 @@
+Cobblemon: Legends Untold v2.2 datapack
+Source: https://modrinth.com/datapack/cobblemon-legendary-structures/version/C38ko2j2
+License declared in Modrinth API: CC0-1.0
+Source archive SHA-512: e19c403c355d29c8ecaac31adb07165122e8aa0122d1aa8d5a61533ee81e3e2b70b59b27749907fe2a2363ca116649b6b15cd7bdcd5ea73e295b750340d153f3
+Changes for this port: Waystones decorations become vanilla mossy stone bricks;
+TSF Item Core items are represented by vanilla items with aventura custom data.
+Fossil textures and encounter anchors were added for Cobblemon 1.8.2/26.3.
+The Mew species override was adapted as a tagged Mew DNA drop without replacing Cobblemon species behavior.

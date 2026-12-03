@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "aventura:regis/regieleki_cave",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 326419807,
+    "spacing": 256,
+    "separation": 80
+  }
+}

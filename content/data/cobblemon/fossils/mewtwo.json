@@ -1,0 +1,14 @@
+{
+  "result": "mewtwo level=50",
+  "fossils": [
+    {
+      "item": "minecraft:paper",
+      "nbt": {
+        "aventura": {
+          "legends_untold_item": "mew_dna"
+        }
+      }
+    },
+    "minecraft:nether_star"
+  ]
+}

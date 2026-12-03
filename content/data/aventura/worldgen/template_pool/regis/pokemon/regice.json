@@ -1,0 +1,24 @@
+{
+  "name": "aventura:regis/pokemon/regice",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "aventura:regis/pokemon/regice",
+        "processors": "minecraft:empty"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "aventura:regis/pokemon/regice_shiny",
+        "processors": "minecraft:empty"
+      }
+    }
+  ]
+}
