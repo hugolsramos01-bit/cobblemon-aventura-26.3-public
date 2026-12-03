@@ -23,6 +23,9 @@ The source describes the experimental `0.7.0-dev` addon, not a complete
 modpack. Survival progression, visual inspection of every structure and
 authenticated multiplayer are not fully validated.
 
+An [experimental dev.1 pre-release](https://github.com/hugolsramos01-bit/cobblemon-aventura-26.3-public/releases/tag/aventura-0.7.0-26.3-dev.1)
+provides separate vanilla and Macaw JARs. Install only one variant.
+
 On 2 December 2026, the source snapshot passed 39 required server GameTests
 with the Cobblemon 1.8.2 development runtime and RCT. The separate Macaw
 conversion validated 537 referenced block states; visual placement and the
